@@ -5,19 +5,17 @@
 </picture>
 </p>
 
-I'm Turtlecute, a Bitcoin educator and privacy advocate from Italy. Most of these apps began as a fix for an app that I used.
+<p align="center">
+<a href="https://github.com/Turtlecute33/Plico"><img src="assets/plico.svg" width="80" alt="Plico"></a>
+<a href="https://github.com/Turtlecute33/Varco"><img src="assets/varco.svg" width="80" alt="Varco"></a>
+<a href="https://github.com/Turtlecute33/Ombra"><img src="assets/ombra.svg" width="80" alt="Ombra"></a>
+<a href="https://github.com/Turtlecute33/MegaGlass"><img src="assets/megaglass.svg" width="80" alt="MegaGlass"></a>
+<a href="https://github.com/Turtlecute33/Fonte"><img src="assets/fonte.svg" width="80" alt="Fonte"></a>
+<a href="https://github.com/Turtlecute33/WisprBoard"><img src="assets/wisprboard.svg" width="80" alt="WisprBoard"></a>
+<a href="https://github.com/Turtlecute33/NotallyXYZ"><img src="assets/notallyxyz.svg" width="80" alt="NotallyXYZ"></a>
+<a href="https://github.com/Turtlecute33/btcpayapp"><img src="assets/btcpayapp.svg" width="80" alt="btcpayapp"></a>
+<a href="https://github.com/Turtlecute33/Automa"><img src="assets/automa.svg" width="80" alt="Automa"></a>
+<a href="https://github.com/Turtlecute33/nubo"><img src="assets/nubo.svg" width="80" alt="Nubo"></a>
+</p>
 
-<a href="https://github.com/Turtlecute33/Plico"><img src="assets/plico.svg" width="164" alt="Plico, email app"></a>
-<a href="https://github.com/Turtlecute33/Varco"><img src="assets/varco.svg" width="164" alt="Varco, SSH client"></a>
-<a href="https://github.com/Turtlecute33/Ombra"><img src="assets/ombra.svg" width="164" alt="Ombra, VPN app"></a>
-<a href="https://github.com/Turtlecute33/MegaGlass"><img src="assets/megaglass.svg" width="164" alt="MegaGlass, cloud drive"></a>
-<a href="https://github.com/Turtlecute33/Fonte"><img src="assets/fonte.svg" width="164" alt="Fonte, app updater"></a>
-<a href="https://github.com/Turtlecute33/WisprBoard"><img src="assets/wisprboard.svg" width="164" alt="WisprBoard, voice keyboard"></a>
-<a href="https://github.com/Turtlecute33/NotallyXYZ"><img src="assets/notallyxyz.svg" width="164" alt="NotallyXYZ, notes app"></a>
-<a href="https://github.com/Turtlecute33/btcpayapp"><img src="assets/btcpayapp.svg" width="164" alt="btcpayapp, Bitcoin payments"></a>
-<a href="https://github.com/Turtlecute33/Automa"><img src="assets/automa.svg" width="164" alt="Automa, AI coding app"></a>
-<a href="https://github.com/Turtlecute33/nubo"><img src="assets/nubo.svg" width="164" alt="Nubo, encrypted cloud"></a>
-
-On the web I run [Adblock test](https://adblock.turtlecute.org), [Debloat.net](https://debloat.net) and [Privacy Activist Kit](https://privacyactivistkit.org), and I write guides in Italian at [turtlecute.org](https://turtlecute.org).
-
-[apps.turtlecute.org](https://apps.turtlecute.org) · [X](https://x.com/Turtlecute33) · [Instagram](https://instagram.com/turtlecute33) · [LinkedIn](https://linkedin.com/in/Turtlecute)
+<p align="center"><a href="https://apps.turtlecute.org">apps.turtlecute.org</a></p>
